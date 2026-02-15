@@ -1,0 +1,8 @@
+{
+  "name": "Kita Chat",
+  "description": "A lightweight modern messaging application with real-time chat, local storage, and live voice/video calls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kita Chat</string>
+    <string name="title_activity_main">Kita Chat</string>
+    <string name="package_name">com.kitachat.app</string>
+    <string name="custom_url_scheme">com.kitachat.app</string>
+</resources>
